@@ -1,0 +1,480 @@
+/* ============================
+   Auth pages (SignUp / Login)
+   ============================ */
+
+.auth-section {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+  background: #2a0e3d;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+.auth-card h2 {
+  margin: 0 0 0.5rem 0;
+  font-weight: 700;
+  color: #1a1512;
+}
+
+.auth-card .gold-accent {
+  width: 48px;
+  height: 3px;
+  background: #c9a24b;
+  margin: 0 auto 1.5rem auto;
+  border-radius: 2px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+  text-align: left;
+}
+
+.auth-form .input-group {
+  position: relative;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 0.8rem 0.2rem;
+  border: none;
+  border-bottom: 2px solid #ddd;
+  font-size: 1rem;
+  background: transparent;
+
+  color: #000 !important;
+  -webkit-text-fill-color: #000 !important;
+  caret-color: #000 !important;
+
+  opacity: 1 !important;
+}
+
+
+
+
+.auth-form textarea {
+  width: 100%;
+  padding: 0.8rem 0.2rem;
+  border: none;
+  border-bottom: 2px solid #ddd;
+  font-size: 1rem;
+  background: transparent;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.auth-form input:focus {
+  border-bottom-color: #c9a24b;
+}
+
+.auth-form label {
+  position: absolute;
+  left: 0.2rem;
+  top: 0.8rem;
+  color: #999;
+  font-size: 0.95rem;
+  pointer-events: none;
+  transition: all 0.2s ease;
+}
+
+.auth-form input:focus + label,
+.auth-form input:not(:placeholder-shown) + label {
+  top: -0.6rem;
+  font-size: 0.75rem;
+  color: #c9a24b;
+}
+
+.auth-error {
+  color: #b3261e;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.auth-info {
+  background: #fbf3e0;
+  border: 1px solid #e8d7a6;
+  color: #6b5a28;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  font-size: 0.9rem;
+  margin: 0;
+  text-align: left;
+}
+
+.auth-switch {
+  margin-top: 1.6rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.auth-switch a {
+  color: #c9a24b;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}
+
+.submit-btn {
+  background: #c9a24b;
+  color: #1a1512;
+  border: none;
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(201, 162, 75, 0.4);
+}
+
+/* ============================
+   Cart icon (Header)
+   ============================ */
+
+.mb-cart-icon-btn {
+  position: relative;
+  background: none;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 0.2rem 0.4rem;
+  line-height: 1;
+}
+
+.mb-cart-badge {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  background: #c9a24b;
+  color: #1a1512;
+  font-size: 0.7rem;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 0.05rem 0.4rem;
+  min-width: 18px;
+  text-align: center;
+}
+
+.nav-auth-btn {
+  background: none;
+  border: 1px solid #c9a24b;
+  color: #c9a24b;
+  border-radius: 6px;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+/* ============================
+   Cart drawer
+   ============================ */
+
+.mb-cart-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease;
+  z-index: 998;
+}
+
+.mb-cart-overlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.mb-cart-drawer {
+  position: fixed;
+  top: 0;
+  right: -380px;
+  width: 340px;
+  max-width: 90vw;
+  height: 100%;
+  background: #fff;
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.25);
+  transition: right 0.3s ease;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+}
+
+.mb-cart-drawer.open {
+  right: 0;
+}
+
+.mb-cart-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.mb-cart-drawer-header h3 {
+  margin: 0;
+  color: #1a1512;
+}
+
+.mb-cart-close {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  color: #888;
+}
+
+.mb-cart-empty {
+  color: #777;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.mb-cart-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  overflow-y: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: block;
+}
+
+.mb-cart-item {
+  display: block;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  color: #1a1512;
+}
+
+.mb-cart-item-info {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  color: #1a1512;
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.mb-cart-item-price {
+  color: #c9a24b;
+  font-weight: 700;
+}
+
+.mb-cart-item-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.mb-cart-item-controls button {
+  background: #f4f0e6;
+  border: none;
+  border-radius: 4px;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.mb-cart-remove {
+  margin-left: auto;
+  background: none !important;
+  color: #b3261e;
+  width: auto !important;
+  text-decoration: underline;
+}
+
+.mb-cart-footer {
+  border-top: 1px solid #eee;
+  padding-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.mb-cart-clear {
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* ============================
+   Add to Cart button (Services)
+   ============================ */
+
+.mb-btn-add-cart {
+  background: #fff;
+  border: 1.5px solid #c9a24b;
+  color: #c9a24b;
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 0.4rem;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.mb-btn-add-cart:hover {
+  background: #c9a24b;
+  color: #fff;
+}
+
+/* ============================
+   Footer social icons
+   ============================ */
+
+.socials {
+  display: flex;
+  gap: 1.1rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-icon {
+  color: #c9a24b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.social-icon:hover {
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* ============================
+   Contact page: review & edit
+   ============================ */
+
+.mb-contact-banner {
+  background: #fbf3e0;
+  border: 1px solid #e8d7a6;
+  color: #6b5a28;
+  border-radius: 10px;
+  padding: 0.9rem 1.2rem;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.mb-contact-review {
+  background: rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(201, 162, 75, 0.35);
+  border-radius: 14px;
+  padding: 2rem;
+}
+
+.mb-contact-review h3 {
+  color: #f4d68a;
+  margin: 0 0 0.5rem 0;
+  font-size: 1.3rem;
+}
+
+.mb-contact-review-hint {
+  color: #e6d9c8;
+  font-size: 0.9rem;
+  margin: 0 0 1.5rem 0;
+  line-height: 1.5;
+}
+
+.mb-contact-review-list {
+  margin: 0 0 2rem 0;
+}
+
+.mb-contact-review-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.mb-contact-review-row:last-child {
+  border-bottom: none;
+}
+
+.mb-contact-review-row dt {
+  color: #c9a24b;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.mb-contact-review-row dd {
+  margin: 0;
+  color: #fff;
+  text-align: right;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.mb-contact-review-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.mb-contact-review-actions .submit-btn {
+  flex: 1;
+  min-width: 220px;
+}
+
+.mb-contact-edit-btn {
+  flex: 1;
+  min-width: 160px;
+  background: transparent;
+  border: 1.5px solid #c9a24b;
+  color: #c9a24b;
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.mb-contact-edit-btn:hover {
+  background: #c9a24b;
+  color: #1a1512;
+}
+
+@media (max-width: 480px) {
+  .mb-contact-review-row {
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .mb-contact-review-row dd {
+    text-align: left;
+  }
+}
+
