@@ -5,32 +5,37 @@ const phoneNumber = "+256758919919";
 
 const images = [
   // --- BRAIDS ---
-  { src: `${import.meta.env.BASE_URL}images/braids2.png`, title: "Classic Box Braids", category: "Braids" },
-  { src: `${import.meta.env.BASE_URL}images/swa1.png`, title: "Box Braids", category: "Braids" },
-  { src: `${import.meta.env.BASE_URL}images/swa2.png`, title: "Boho Passion Twists", category: "Braids" },
-  { src: `${import.meta.env.BASE_URL}images/swa3.png`, title: "Braided Hairstyles For Kids", category: "Braids" },
-  { src: `${import.meta.env.BASE_URL}images/swa7.png`, title: "Overlapping Braids", category: "Braids" },
-
+  {src: "/braids2.png", 
+    title: "Classic Box Braids", 
+    category: "Braids" },
+  { src:"/swa1.png", title: "Box Braids", category: "Braids" },
+  { src: "/swa2.png", title: "Boho Passion Twists", category: "Braids" },
+  { src:"/swa3.png", title: "Braided Hairstyles For Kids", category: "Braids" },
+  { src: "/swa7.png", title: "Overlapping Braids", category: "Braids" },
+  
   // --- NATURAL ---
-  { src: `${import.meta.env.BASE_URL}images/swa9.png`, title: "Defined Natural Curls", category: "Natural" },
-  { src: `${import.meta.env.BASE_URL}images/12.png`, title: "Healthy 4C Twist-Out", category: "Natural" },
-  { src: `${import.meta.env.BASE_URL}images/swa4.png`, title: "Medium-length natural haircut", category: "Natural" },
-  { src: `${import.meta.env.BASE_URL}images/saw14.png`, title: "Taper curly haircut", category: "Natural" },
-  { src: `${import.meta.env.BASE_URL}images/saw13.png`, title: "Bantu knot", category: "Natural" },
+  { src: "/swa9.png", title: "Defined Natural Curls", category: "Natural" },
+  { src: "/12.png", title: "Healthy 4C Twist-Out", category: "Natural" },
+  { src: "/swa4.png", title: "Medium-length natural haircut", category: "Natural" },
+  { src: "/saw14.png", title: "Taper curly haircut", category: "Natural" },
+  { src: "/saw13.png", title: "Bantu knot", category: "Natural" },
+  
 
   // --- UPDO ---
-  { src: `${import.meta.env.BASE_URL}images/saw15.png`, title: "Elegant High Bun", category: "Updo" },
-  { src: `${import.meta.env.BASE_URL}images/swa11.png`, title: "Sleek Bridal Updo", category: "Updo" },
-  { src: `${import.meta.env.BASE_URL}images/swa1.png`, title: "Braided Top Knot", category: "Updo" },
-  { src: `${import.meta.env.BASE_URL}images/swa2.png`, title: "Crown Twist Updo", category: "Updo" },
-  { src: `${import.meta.env.BASE_URL}images/r.png`, title: "Curly/Coily Updo", category: "Updo" },
+  { src: "/saw15.png", title: "Elegant High Bun", category: "Updo" },
+  { src: "/swa11.png", title: "Sleek Bridal Updo", category: "Updo" },
+  { src: "/swa1.png", title: "Braided Top Knot", category: "Updo" },
+  { src: "/swa2.png", title: "Crown Twist Updo", category: "Updo" },
+  { src: "/r.png", title: "Curly/Coily Updo", category: "Updo" },
+ 
 
   // --- COLORING ---
-  { src: `${import.meta.env.BASE_URL}images/swb.jpg`, title: "Copper Tinted Tresses", category: "Coloring" },
-  { src: `${import.meta.env.BASE_URL}images/swa6.png`, title: "Copper Tresses", category: "Coloring" },
-  { src: `${import.meta.env.BASE_URL}images/swwa6.png`, title: "Burgundy Ombre", category: "Coloring" },
-  { src: `${import.meta.env.BASE_URL}images/swwa7.png`, title: "Burgundy golden", category: "Coloring" },
-  { src: `${import.meta.env.BASE_URL}images/saw15.png`, title: "Burgundy light purple", category: "Coloring" },
+  { src: "/swb.jpg", title: "Copper Tinted Tresses", category: "Coloring" },
+  { src: "/swa6.png", title: "Copper Tresses", category: "Coloring" },
+  { src: "/swwa6.png", title: "Burgundy Ombre", category: "Coloring" },
+  { src: "/swwa7.png", title: "Burgundy golden", category: "Coloring" },
+  { src: "/saw15.png", title: "Burgundy light purple", category: "Coloring" },
+  
 ];
 
 export default function Gallery() {

@@ -13,7 +13,6 @@ import Footer from './components/Footer.jsx';
 import SignUp from './components/SignUp.jsx';
 import Login from './components/Login.jsx';
 import ProtectedRoute from './components/protectedroute.jsx';
-
 import { CartProvider } from './context/CartContext.jsx';
 import { AuthProvider } from './context/AuthContext.jsx';
 
@@ -71,26 +70,24 @@ function App() {
                       <section className="hero">
                         <div className="hero-moving-gallery">
                           <div className="gallery-track">
-                            <div className="gallery-track">
-  <img src={`${import.meta.env.BASE_URL}images/swa1.png`} alt="Twist 1" />
-  <img src={`${import.meta.env.BASE_URL}images/swa3.png`} alt="Twist 2" />
-  <img src={`${import.meta.env.BASE_URL}images/swa5.png`} alt="Twist 3" />
-  <img src={`${import.meta.env.BASE_URL}images/saw14.png`} alt="Twist 4" />
-  <img src={`${import.meta.env.BASE_URL}images/saw15.png`} alt="Twist 5" />
-  <img src={`${import.meta.env.BASE_URL}images/swa9.png`} alt="Twist 6" />
-  <img src={`${import.meta.env.BASE_URL}images/12.png`} alt="Twist 7" />
-  <img src={`${import.meta.env.BASE_URL}images/swwa6.png`} alt="Twist 8" />
-  <img src={`${import.meta.env.BASE_URL}images/swwa7.png`} alt="Twist 9" />
-  <img src={`${import.meta.env.BASE_URL}images/swa11.png`} alt="Twist 10" />
-  <img src={`${import.meta.env.BASE_URL}images/swa1.png`} alt="Twist 11" />
-  <img src={`${import.meta.env.BASE_URL}images/swwa5.png`} alt="Twist 12" />
-  <img src={`${import.meta.env.BASE_URL}images/12.png`} alt="Twist 13" />
-  <img src={`${import.meta.env.BASE_URL}images/swwa6.png`} alt="Twist 14" />
-  <img src={`${import.meta.env.BASE_URL}images/swwa7.png`} alt="Twist 15" />
-  <img src={`${import.meta.env.BASE_URL}images/swa11.png`} alt="Twist 16" />
-  <img src={`${import.meta.env.BASE_URL}images/swa1.png`} alt="Twist 17" />
-  <img src={`${import.meta.env.BASE_URL}images/swwa5.png`} alt="Twist 18" />
-</div>
+                            <img src="/swa1.png" alt="Twist 1" />
+                            <img src="/swa3.png" alt="Twist 2" />
+                            <img src="/swa5.png" alt="Twist 3" />
+                            <img src="/saw14.png" alt="Twist 4" />
+                            <img src="/saw15.png" alt="Twist 5" />
+                            <img src="/swa9.png" alt="Twist 6" />
+                            <img src="/12.png" alt="Twist 7" />
+                            <img src="/swwa6.png" alt="Twist 8" />
+                            <img src="/swwa7.png" alt="Twist 9" />
+                            <img src="/swa11.png" alt="Twist 10" />
+                            <img src="/swa1.png" alt="Twist 11" />
+                            <img src="/swwa5.png" alt="Twist 12" />
+                            <img src="/12.png" alt="Twist 13" />
+                            <img src="/swwa6.png" alt="Twist 14" />
+                            <img src="/swwa7.png" alt="Twist 15" />
+                            <img src="/swa11.png" alt="Twist 16" />
+                            <img src="/swa1.png" alt="Twist 17" />
+                            <img src="/swwa5.png" alt="Twist 18" />
                           </div>
                         </div>
 
@@ -167,9 +164,7 @@ function App() {
                             Explore Our Styles
                           </a>
 
-                          <a href="/login" className="btn-contact">
-                            Login to Continue
-                          </a>
+                          
                         </div>
                       </div>
                     </section>
