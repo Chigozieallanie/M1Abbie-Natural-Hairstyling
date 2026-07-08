@@ -139,7 +139,7 @@ const naturalHairCare = [
 const bridalHairServices = [
   {
     title: 'Bridal Hair Package (Bride Only)',
-    image: '/bridal package.png',
+    image: `${import.meta.env.BASE_URL}bridal package.png`,
     desc: 'Consultation, optional trial session, and wedding day styling tailored to the bride’s preferences, with or without extensions.',
     options: [
       { name: 'Bridal Hair Package (Bride Only)', price: 'From UGX 500,000', duration: '2 hours' },
@@ -147,7 +147,7 @@ const bridalHairServices = [
   },
   {
     title: 'Bridal Entourage Styling',
-    image: '/bidat entro.png',
+    image: `${import.meta.env.BASE_URL}bidat entro.png`,
     desc: 'Coordinated hairstyles for the bridal party, customized to complement the wedding theme. Group bookings may qualify for discounts.',
     options: [
       { name: 'Bridal Entourage Styling', price: 'From UGX 100,000', duration: '1 hour' },
@@ -155,7 +155,7 @@ const bridalHairServices = [
   },
   {
     title: 'Wedding guest styles',
-    image: '/wedding g.png',
+    image: `${import.meta.env.BASE_URL}wedding g.png`,
     desc: 'Elegant hairstyles for wedding attendees, suitable for various hair types and lengths. Pricing depends on the complexity of the chosen style.',
     options: [
       { name: 'Wedding guest styles', price: 'From UGX 45,000', duration: '105–120 minutes' },
@@ -163,7 +163,7 @@ const bridalHairServices = [
   },
   {
     title: 'Bridal Hair Package (Bride Only)',
-    image: '/hai3.png',
+    image: `${import.meta.env.BASE_URL}hai3.png`,
     desc: 'Consultation, optional trial session, and wedding day styling tailored to the bride’s preferences, with or without extensions.',
     options: [
       { name: 'Bridal Hair Package (Bride Only)', price: 'From UGX 500,000', duration: '2 hours' },
@@ -171,7 +171,7 @@ const bridalHairServices = [
   },
   {
     title: 'Bridal Hair Package (Bride Only)',
-    image: '/hai2.png',
+    image: `${import.meta.env.BASE_URL}hai2.png`,
     desc: 'Consultation, optional trial session, and wedding day styling tailored to the bride’s preferences, with or without extensions.',
     options: [
       { name: 'Bridal Hair Package (Bride Only)', price: 'From UGX 500,000', duration: '2 hours' },
@@ -179,7 +179,7 @@ const bridalHairServices = [
   },
   {
     title: 'Bridal Hair Package (Bride Only)',
-    image: '/hai2.png',
+    image: `${import.meta.env.BASE_URL}hai2.png`,
     desc: 'Consultation, optional trial session, and wedding day styling tailored to the bride’s preferences, with or without extensions.',
     options: [
       { name: 'Bridal Hair Package (Bride Only)', price: 'From UGX 500,000', duration: '2 hours' },
@@ -187,7 +187,7 @@ const bridalHairServices = [
   },
   {
     title: 'Bridal Hair Package (Bride Only)',
-    image: '/hai2.png',
+    image: `${import.meta.env.BASE_URL}hai2.png`,
     desc: 'Consultation, optional trial session, and wedding day styling tailored to the bride’s preferences, with or without extensions.',
     options: [
       { name: 'Bridal Hair Package (Bride Only)', price: 'From UGX 500,000', duration: '2 hours' },
@@ -195,7 +195,7 @@ const bridalHairServices = [
   },
   {
     title: 'Bridal Hair Package (Bride Only)',
-    image: '/hai2.png',
+    image: `${import.meta.env.BASE_URL}hai2.png`,
     desc: 'Consultation, optional trial session, and wedding day styling tailored to the bride’s preferences, with or without extensions.',
     options: [
       { name: 'Bridal Hair Package (Bride Only)', price: 'From UGX 500,000', duration: '2 hours' },

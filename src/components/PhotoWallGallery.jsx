@@ -1,19 +1,19 @@
 import React from 'react';
 
 const images = [
-  '/swa1.png',
-  '/swa3.png',
-  '/swa5.png',
-  '/saw14.png',
-  '/saw15.png',
-  '/swa9.png',
-  '/12.png',
-  '/swwa6.png',
-  '/swwa7.png',
-  '/swa11.png',
-  '/swwa5.png',
-  '/swa11.png',
-  '/swwa5.png',
+ `${import.meta.env.BASE_URL}swa1.png`,
+`${import.meta.env.BASE_URL}swa3.png`,
+`${import.meta.env.BASE_URL}swa5.png`,
+`${import.meta.env.BASE_URL}saw14.png`,
+`${import.meta.env.BASE_URL}saw15.png`,
+`${import.meta.env.BASE_URL}swa9.png`,
+`${import.meta.env.BASE_URL}12.png`,
+`${import.meta.env.BASE_URL}swwa6.png`,
+`${import.meta.env.BASE_URL}swwa7.png`,
+`${import.meta.env.BASE_URL}swa11.png`,
+`${import.meta.env.BASE_URL}swwa5.png`,
+`${import.meta.env.BASE_URL}swa11.png`,
+`${import.meta.env.BASE_URL}swwa5.png`,
 ];
 
 const NUM_COLUMNS = 6;

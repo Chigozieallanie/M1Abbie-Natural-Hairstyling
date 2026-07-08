@@ -5,45 +5,44 @@ const phoneNumber = "+256758919919";
 
 const images = [
   // --- BRAIDS ---
-  {src: "/braids2.png", 
+  {src: `${import.meta.env.BASE_URL}braids2.png`, 
     title: "Classic Box Braids", 
     category: "Braids" },
-  { src:"/swa1.png", title: "Box Braids", category: "Braids" },
-  { src: "/swa2.png", title: "Boho Passion Twists", category: "Braids" },
-  { src:"/swa3.png", title: "Braided Hairstyles For Kids", category: "Braids" },
-  { src: "/swa7.png", title: "Overlapping Braids", category: "Braids" },
-  { src: "/swa7.png", title: "Overlapping Braids", category: "Braids" },
-  { src: "/r.png", title: "Curly/Coily Updo", category: "Updo" },
+  { src:`${import.meta.env.BASE_URL}swa1.png`, title: "Box Braids", category: "Braids" },
+  { src: `${import.meta.env.BASE_URL}swa2.png`, title: "Boho Passion Twists", category: "Braids" },
+  { src:`${import.meta.env.BASE_URL}swa3.png`, title: "Braided Hairstyles For Kids", category: "Braids" },
+  { src: `${import.meta.env.BASE_URL}swa7.png`, title: "Overlapping Braids", category: "Braids" },
+  { src: `${import.meta.env.BASE_URL}swa7.png`, title: "Overlapping Braids", category: "Braids" },
+  { src: `${import.meta.env.BASE_URL}r.png`, title: "Curly/Coily Updo", category: "Updo" },
  
   
   
   // --- NATURAL ---
-  { src: "/swa9.png", title: "Defined Natural Curls", category: "Natural" },
-  { src: "/12.png", title: "Healthy 4C Twist-Out", category: "Natural" },
-  { src: "/swa4.png", title: "Medium-length natural haircut", category: "Natural" },
-  { src: "/saw14.png", title: "Taper curly haircut", category: "Natural" },
-  { src: "/saw13.png", title: "Bantu knot", category: "Natural" },
-  { src: "/saw13.png", title: "Bantu knot", category: "Natural" },
+  { src: `${import.meta.env.BASE_URL}swa9.png`, title: "Defined Natural Curls", category: "Natural" },
+  { src: `${import.meta.env.BASE_URL}12.png`, title: "Healthy 4C Twist-Out", category: "Natural" },
+  { src: `${import.meta.env.BASE_URL}swa4.png`, title: "Medium-length natural haircut", category: "Natural" },
+  { src: `${import.meta.env.BASE_URL}saw14.png`, title: "Taper curly haircut", category: "Natural" },
+  { src: `${import.meta.env.BASE_URL}saw13.png`, title: "Bantu knot", category: "Natural" },
+  { src: `${import.meta.env.BASE_URL}saw13.png`, title: "Bantu knot", category: "Natural" },
   
  
 
   // --- UPDO ---
-  { src: "/saw15.png", title: "Elegant High Bun", category: "Updo" },
-  { src: "/swa11.png", title: "Sleek Bridal Updo", category: "Updo" },
-  { src: "/swa1.png", title: "Braided Top Knot", category: "Updo" },
-  { src: "/swa2.png", title: "Crown Twist Updo", category: "Updo" },
-  { src: "/r.png", title: "Curly/Coily Updo", category: "Updo" },
-  { src: "/r.png", title: "Curly/Coily Updo", category: "Updo" },
+  { src: `${import.meta.env.BASE_URL}saw15.png`, title: "Elegant High Bun", category: "Updo" },
+  { src: `${import.meta.env.BASE_URL}swa11.png`, title: "Sleek Bridal Updo", category: "Updo" },
+  { src: `${import.meta.env.BASE_URL}swa1.png`, title: "Braided Top Knot", category: "Updo" },
+  { src: `${import.meta.env.BASE_URL}swa2.png`, title: "Crown Twist Updo", category: "Updo" },
+  { src: `${import.meta.env.BASE_URL}r.png`, title: "Curly/Coily Updo", category: "Updo" },
+  { src: `${import.meta.env.BASE_URL}r.png`, title: "Curly/Coily Updo", category: "Updo" },
  
 
   // --- COLORING ---
-  { src: "/swb.jpg", title: "Copper Tinted Tresses", category: "Coloring" },
-  { src: "/swa6.png", title: "Copper Tresses", category: "Coloring" },
-  { src: "/swwa6.png", title: "Burgundy Ombre", category: "Coloring" },
-  { src: "/swwa7.png", title: "Burgundy golden", category: "Coloring" },
-  { src: "/saw15.png", title: "Burgundy light purple", category: "Coloring" },
-  { src: "/r.png", title: "Curly/Coily Updo", category: "Updo" },
- 
+  { src: `${import.meta.env.BASE_URL}swb.jpg`, title: "Copper Tinted Tresses", category: "Coloring" },
+  { src: `${import.meta.env.BASE_URL}swa6.png`, title: "Copper Tresses", category: "Coloring" },
+  { src: `${import.meta.env.BASE_URL}swwa6.png`, title: "Burgundy Ombre", category: "Coloring" },
+  { src: `${import.meta.env.BASE_URL}swwa7.png`, title: "Burgundy golden", category: "Coloring" },
+  { src: `${import.meta.env.BASE_URL}saw15.png`, title: "Burgundy light purple", category: "Coloring" },
+  { src: `${import.meta.env.BASE_URL}r.png`, title: "Curly/Coily Updo", category: "Updo" },
   
   
 ];
