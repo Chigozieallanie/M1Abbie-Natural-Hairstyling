@@ -2,7 +2,7 @@ import React from 'react';
 import './App.css';
 import './auth-cart.css';
 
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 
 import Header from './components/Header.jsx';
 import Hero from './components/Hero.jsx';

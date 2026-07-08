@@ -12,6 +12,8 @@ const images = [
   '/swwa7.png',
   '/swa11.png',
   '/swwa5.png',
+  '/swa11.png',
+  '/swwa5.png',
 ];
 
 const NUM_COLUMNS = 6;
