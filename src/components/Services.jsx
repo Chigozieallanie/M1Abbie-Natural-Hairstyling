@@ -43,6 +43,30 @@ const naturalHairStyling = [
       { name: 'Fluffy/ Loose Twists/Braids', price: 'UGX 45,000', duration: '6 hours' },
     ],
   },
+  {
+    title: 'Fluffy/ Loose Twists/Braids',
+    image: '/fluffy.png',
+    desc: 'Soft, airy texture. Hair is twisted/braided in a relaxed, undone style. No add-ons, just your natural hair in a beautiful, free-flowing style.',
+    options: [
+      { name: 'Fluffy/ Loose Twists/Braids', price: 'UGX 45,000', duration: '6 hours' },
+    ],
+  },
+  {
+    title: 'Fluffy/ Loose Twists/Braids',
+    image: '/fluffy.png',
+    desc: 'Soft, airy texture. Hair is twisted/braided in a relaxed, undone style. No add-ons, just your natural hair in a beautiful, free-flowing style.',
+    options: [
+      { name: 'Fluffy/ Loose Twists/Braids', price: 'UGX 45,000', duration: '6 hours' },
+    ],
+  },
+  {
+    title: 'Fluffy/ Loose Twists/Braids',
+    image: '/fluffy.png',
+    desc: 'Soft, airy texture. Hair is twisted/braided in a relaxed, undone style. No add-ons, just your natural hair in a beautiful, free-flowing style.',
+    options: [
+      { name: 'Fluffy/ Loose Twists/Braids', price: 'UGX 45,000', duration: '6 hours' },
+    ],
+  },
 ];
 
 const naturalHairCare = [
@@ -86,6 +110,30 @@ const naturalHairCare = [
       { name: 'Hair Products', price: 'From UGX 25,000', duration: '1–2½ hours' },
     ],
   },
+  {
+    title: 'Hair Product',
+    image: '/kkkk.png',
+    desc: 'Shampooing & conditioning .',
+    options: [
+      { name: 'Hair Products', price: 'From UGX 25,000', duration: '1–2½ hours' },
+    ],
+  },
+  {
+    title: 'Hair Product',
+    image: '/kkkk.png',
+    desc: 'Shampooing & conditioning .',
+    options: [
+      { name: 'Hair Products', price: 'From UGX 25,000', duration: '1–2½ hours' },
+    ],
+  },
+  {
+    title: 'Hair Product',
+    image: '/kkkk.png',
+    desc: 'Shampooing & conditioning .',
+    options: [
+      { name: 'Hair Products', price: 'From UGX 25,000', duration: '1–2½ hours' },
+    ],
+  },
 ];
 
 const bridalHairServices = [
@@ -116,6 +164,30 @@ const bridalHairServices = [
   {
     title: 'Bridal Hair Package (Bride Only)',
     image: '/hai3.png',
+    desc: 'Consultation, optional trial session, and wedding day styling tailored to the bride’s preferences, with or without extensions.',
+    options: [
+      { name: 'Bridal Hair Package (Bride Only)', price: 'From UGX 500,000', duration: '2 hours' },
+    ],
+  },
+  {
+    title: 'Bridal Hair Package (Bride Only)',
+    image: '/hai2.png',
+    desc: 'Consultation, optional trial session, and wedding day styling tailored to the bride’s preferences, with or without extensions.',
+    options: [
+      { name: 'Bridal Hair Package (Bride Only)', price: 'From UGX 500,000', duration: '2 hours' },
+    ],
+  },
+  {
+    title: 'Bridal Hair Package (Bride Only)',
+    image: '/hai2.png',
+    desc: 'Consultation, optional trial session, and wedding day styling tailored to the bride’s preferences, with or without extensions.',
+    options: [
+      { name: 'Bridal Hair Package (Bride Only)', price: 'From UGX 500,000', duration: '2 hours' },
+    ],
+  },
+  {
+    title: 'Bridal Hair Package (Bride Only)',
+    image: '/hai2.png',
     desc: 'Consultation, optional trial session, and wedding day styling tailored to the bride’s preferences, with or without extensions.',
     options: [
       { name: 'Bridal Hair Package (Bride Only)', price: 'From UGX 500,000', duration: '2 hours' },

@@ -15,6 +15,7 @@ import Login from './components/Login.jsx';
 import ProtectedRoute from './components/protectedroute.jsx';
 import { CartProvider } from './context/CartContext.jsx';
 import { AuthProvider } from './context/AuthContext.jsx';
+import PhotoWallGallery from './components/PhotoWallGallery.jsx';
 
 function App() {
   return (
@@ -67,29 +68,8 @@ function App() {
                         </div>
                       </section>
 
-                      <section className="hero">
-                        <div className="hero-moving-gallery">
-                          <div className="gallery-track">
-                            <img src="/swa1.png" alt="Twist 1" />
-                            <img src="/swa3.png" alt="Twist 2" />
-                            <img src="/swa5.png" alt="Twist 3" />
-                            <img src="/saw14.png" alt="Twist 4" />
-                            <img src="/saw15.png" alt="Twist 5" />
-                            <img src="/swa9.png" alt="Twist 6" />
-                            <img src="/12.png" alt="Twist 7" />
-                            <img src="/swwa6.png" alt="Twist 8" />
-                            <img src="/swwa7.png" alt="Twist 9" />
-                            <img src="/swa11.png" alt="Twist 10" />
-                            <img src="/swa1.png" alt="Twist 11" />
-                            <img src="/swwa5.png" alt="Twist 12" />
-                            <img src="/12.png" alt="Twist 13" />
-                            <img src="/swwa6.png" alt="Twist 14" />
-                            <img src="/swwa7.png" alt="Twist 15" />
-                            <img src="/swa11.png" alt="Twist 16" />
-                            <img src="/swa1.png" alt="Twist 17" />
-                            <img src="/swwa5.png" alt="Twist 18" />
-                          </div>
-                        </div>
+                      <section className="hero mb-gallery-hero">
+                        <PhotoWallGallery />
 
                         <div className="hero-inner">
                           <div className="hero-content">

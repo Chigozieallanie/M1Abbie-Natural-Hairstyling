@@ -12,6 +12,10 @@ const images = [
   { src: "/swa2.png", title: "Boho Passion Twists", category: "Braids" },
   { src:"/swa3.png", title: "Braided Hairstyles For Kids", category: "Braids" },
   { src: "/swa7.png", title: "Overlapping Braids", category: "Braids" },
+  { src: "/swa7.png", title: "Overlapping Braids", category: "Braids" },
+  { src: "/r.png", title: "Curly/Coily Updo", category: "Updo" },
+ 
+  
   
   // --- NATURAL ---
   { src: "/swa9.png", title: "Defined Natural Curls", category: "Natural" },
@@ -19,13 +23,16 @@ const images = [
   { src: "/swa4.png", title: "Medium-length natural haircut", category: "Natural" },
   { src: "/saw14.png", title: "Taper curly haircut", category: "Natural" },
   { src: "/saw13.png", title: "Bantu knot", category: "Natural" },
+  { src: "/saw13.png", title: "Bantu knot", category: "Natural" },
   
+ 
 
   // --- UPDO ---
   { src: "/saw15.png", title: "Elegant High Bun", category: "Updo" },
   { src: "/swa11.png", title: "Sleek Bridal Updo", category: "Updo" },
   { src: "/swa1.png", title: "Braided Top Knot", category: "Updo" },
   { src: "/swa2.png", title: "Crown Twist Updo", category: "Updo" },
+  { src: "/r.png", title: "Curly/Coily Updo", category: "Updo" },
   { src: "/r.png", title: "Curly/Coily Updo", category: "Updo" },
  
 
@@ -35,6 +42,9 @@ const images = [
   { src: "/swwa6.png", title: "Burgundy Ombre", category: "Coloring" },
   { src: "/swwa7.png", title: "Burgundy golden", category: "Coloring" },
   { src: "/saw15.png", title: "Burgundy light purple", category: "Coloring" },
+  { src: "/r.png", title: "Curly/Coily Updo", category: "Updo" },
+ 
+  
   
 ];
 
