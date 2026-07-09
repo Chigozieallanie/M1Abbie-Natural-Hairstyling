@@ -58,7 +58,7 @@ function App() {
 
                             <a
                               className="welcome-link"
-                              href="https://wa.me/256758919919?text=Hello%20MiAbbie%20Natural%20Hairstyling!%20I%20would%20like%20to%20book%20an%20appointment."
+                              href="https://wa.me/256779232612?text=Hello%20MiAbbie%20Natural%20Hairstyling!%20I%20would%20like%20to%20book%20an%20appointment."
                               target="_blank"
                               rel="noopener noreferrer"
                             >

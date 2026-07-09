@@ -7,39 +7,40 @@ export default function SignUp() {
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
   const [enteredCode, setEnteredCode] = useState('');
-  const [generatedCode, setGeneratedCode] = useState('');
   const [error, setError] = useState('');
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const navigate = useNavigate();
   const { registerUser, verifyUser } = useAuth();
 
-  const handleSendCode = (e) => {
+  const handleSendCode = async (e) => {
     e.preventDefault();
     setError('');
+    setIsSubmitting(true);
 
-    const result = registerUser(email, phone);
+    const result = await registerUser(email, phone);
+    setIsSubmitting(false);
+
     if (!result.success) {
       setError(result.message);
       return;
     }
 
-    // MOCK verification code, generated in the browser since there's no
-    // backend yet to actually send an email/SMS. Replace this block with
-    // a call to your backend once it exists.
-    const code = Math.floor(100000 + Math.random() * 900000).toString();
-    setGeneratedCode(code);
     setStep(2);
   };
 
-  const handleVerify = (e) => {
+  const handleVerify = async (e) => {
     e.preventDefault();
     setError('');
+    setIsSubmitting(true);
 
-    if (enteredCode.trim() !== generatedCode) {
-      setError('That code doesn\u2019t match. Please check and try again.');
+    const result = await verifyUser(email, enteredCode.trim());
+    setIsSubmitting(false);
+
+    if (!result.success) {
+      setError(result.message);
       return;
     }
 
-    verifyUser(email);
     navigate('/login');
   };
 
@@ -74,8 +75,8 @@ export default function SignUp() {
 
             {error && <p className="auth-error">{error}</p>}
 
-            <button className="submit-btn" type="submit">
-              Send Verification Code
+            <button className="submit-btn" type="submit" disabled={isSubmitting}>
+              {isSubmitting ? 'Sending...' : 'Send Verification Code'}
             </button>
           </form>
         )}
@@ -83,9 +84,8 @@ export default function SignUp() {
         {step === 2 && (
           <form className="auth-form" onSubmit={handleVerify}>
             <p className="auth-info">
-              No backend is connected yet, so this is a demo code rather than
-              a real email or SMS. For now, enter this code:{' '}
-              <strong>{generatedCode}</strong>
+              We sent a 6-digit verification code to <strong>{email}</strong>.
+              Enter it below to confirm your account.
             </p>
 
             <div className="input-group">
@@ -102,8 +102,8 @@ export default function SignUp() {
 
             {error && <p className="auth-error">{error}</p>}
 
-            <button className="submit-btn" type="submit">
-              Verify &amp; Continue
+            <button className="submit-btn" type="submit" disabled={isSubmitting}>
+              {isSubmitting ? 'Verifying...' : 'Verify & Continue'}
             </button>
           </form>
         )}

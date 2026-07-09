@@ -5,14 +5,18 @@ import { useAuth } from '../context/AuthContext';
 export default function Login() {
   const [email, setEmail] = useState('');
   const [error, setError] = useState('');
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const navigate = useNavigate();
   const { loginUser } = useAuth();
 
-  const handleLogin = (e) => {
+  const handleLogin = async (e) => {
     e.preventDefault();
     setError('');
+    setIsSubmitting(true);
 
-    const result = loginUser(email);
+    const result = await loginUser(email);
+    setIsSubmitting(false);
+
     if (!result.success) {
       setError(result.message);
       return;
@@ -41,8 +45,8 @@ export default function Login() {
 
           {error && <p className="auth-error">{error}</p>}
 
-          <button className="submit-btn" type="submit">
-            Log In
+          <button className="submit-btn" type="submit" disabled={isSubmitting}>
+            {isSubmitting ? 'Logging in...' : 'Log In'}
           </button>
         </form>
 

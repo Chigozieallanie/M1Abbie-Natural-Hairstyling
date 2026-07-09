@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 
-const whatsappNumber = '+256758919919';
+const whatsappNumber = '+256779232612';
 const STORAGE_KEY = 'miabbie_last_request';
 
 export default function Contact() {

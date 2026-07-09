@@ -1,29 +1,21 @@
 import React, { createContext, useContext, useState } from 'react';
 
-// NOTE: This is a frontend-only mock so the signup/login flow can be built
-// and tested before a real backend exists. "Users" live in localStorage
-// instead of a database, and the verification code is generated in the
-// browser instead of being sent by email/SMS. Swap registerUser/verifyUser/
-// loginUser for real API calls once the backend is ready — the component
-// code in SignUp.jsx and Login.jsx won't need to change shape.
+// In development, this is a relative path — Vite's dev server proxy
+// (configured in vite.config.js) forwards it to your local Django server
+// at localhost:8000, so no CORS setup is needed locally.
+//
+// In production, there's no Vite dev server to do that forwarding, so this
+// needs to point directly at wherever your Django backend is actually
+// deployed (e.g. Render/Railway). Update the string below once that
+// happens — everything else in this file stays the same.
+const API_BASE = import.meta.env.DEV
+  ? '/api/auth'
+  : 'https://your-deployed-backend.com/api/auth';
 
 const AuthContext = createContext();
 
 export function useAuth() {
   return useContext(AuthContext);
-}
-
-function getUsers() {
-  try {
-    const stored = localStorage.getItem('miabbie_users');
-    return stored ? JSON.parse(stored) : [];
-  } catch {
-    return [];
-  }
-}
-
-function saveUsers(users) {
-  localStorage.setItem('miabbie_users', JSON.stringify(users));
 }
 
 export function AuthProvider({ children }) {
@@ -36,39 +28,78 @@ export function AuthProvider({ children }) {
     }
   });
 
-  const registerUser = (email, phone) => {
-    const users = getUsers();
-    if (users.some((u) => u.email === email)) {
-      return { success: false, message: 'An account with this email already exists.' };
+  const registerUser = async (email, phone) => {
+    try {
+      const res = await fetch(`${API_BASE}/signup/`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, phone }),
+      });
+      const data = await res.json();
+
+      if (!res.ok) {
+        // Django returns errors keyed by field, e.g. { email: ["..."] }
+        const message =
+          data.email?.[0] || data.phone?.[0] || data.detail || 'Something went wrong. Please try again.';
+        return { success: false, message };
+      }
+
+      return { success: true };
+    } catch {
+      return { success: false, message: 'Could not reach the server. Is the backend running?' };
     }
-    users.push({ email, phone, verified: false });
-    saveUsers(users);
-    return { success: true };
   };
 
-  const verifyUser = (email) => {
-    const users = getUsers().map((u) =>
-      u.email === email ? { ...u, verified: true } : u
-    );
-    saveUsers(users);
+  const verifyUser = async (email, code) => {
+    try {
+      const res = await fetch(`${API_BASE}/verify/`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, code }),
+      });
+      const data = await res.json();
+
+      if (!res.ok) {
+        return { success: false, message: data.error || 'Verification failed. Please try again.' };
+      }
+
+      return { success: true };
+    } catch {
+      return { success: false, message: 'Could not reach the server. Is the backend running?' };
+    }
   };
 
-  const loginUser = (email) => {
-    const user = getUsers().find((u) => u.email === email);
-    if (!user) {
-      return { success: false, message: 'No account found with this email. Please sign up first.' };
+  const loginUser = async (email) => {
+    try {
+      const res = await fetch(`${API_BASE}/login/`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email }),
+      });
+      const data = await res.json();
+
+      if (!res.ok) {
+        return { success: false, message: data.error || 'Login failed. Please try again.' };
+      }
+
+      // Store JWT tokens for future authenticated requests, and the user
+      // for the "who's logged in" UI state (Header, etc.)
+      localStorage.setItem('miabbie_access_token', data.access);
+      localStorage.setItem('miabbie_refresh_token', data.refresh);
+      localStorage.setItem('miabbie_current_user', JSON.stringify(data.user));
+
+      setCurrentUser(data.user);
+      return { success: true };
+    } catch {
+      return { success: false, message: 'Could not reach the server. Is the backend running?' };
     }
-    if (!user.verified) {
-      return { success: false, message: 'Please verify your email before logging in.' };
-    }
-    setCurrentUser(user);
-    localStorage.setItem('miabbie_current_user', JSON.stringify(user));
-    return { success: true };
   };
 
   const logout = () => {
     setCurrentUser(null);
     localStorage.removeItem('miabbie_current_user');
+    localStorage.removeItem('miabbie_access_token');
+    localStorage.removeItem('miabbie_refresh_token');
   };
 
   return (

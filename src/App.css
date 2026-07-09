@@ -6,7 +6,7 @@
 }
 
 body {
-  background: linear-gradient(135deg, #2b0b3a 0%, #4a0e3e 50%, #7a1f6f 100%);
+  background: linear-gradient(135deg, #2b1810 0%, #4a2818 50%, #7a4a24 100%);
   background-attachment: fixed;
   margin: 0;
   padding: 0;
@@ -28,7 +28,7 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 1.2rem 5%;
-  background: rgba(58, 15, 47, 0.95);
+  background: rgba(43, 24, 16, 0.95);
   backdrop-filter: blur(10px);
   position: sticky;
   top: 0;
@@ -65,7 +65,7 @@ body {
   padding: 8rem 1rem;
   position: relative;
   overflow: hidden;
-  background-image: linear-gradient(180deg, rgba(20, 6, 30, 0.8), rgba(40, 10, 40, 0.7)),
+  background-image: linear-gradient(180deg, rgba(26, 15, 10, 0.8), rgba(50, 28, 15, 0.7)),
     url('../public/swwa.png');
   background-size: cover;
   background-position: center 18%;
@@ -118,7 +118,7 @@ body {
 
 .welcome-content h2 {
   font-size: 2.2rem;
-  color: #eceae3;
+  color: #f5e6d3;
   margin-bottom: 1.5rem;
 }
 
@@ -157,7 +157,7 @@ body {
   padding: 1rem 2.5rem;
   margin-top: 1rem;
   background: #ffd166;
-  color: #2b0b3a;
+  color: #2b1810;
   font-weight: 800;
   border-radius: 50px;
   text-decoration: none;
@@ -190,7 +190,7 @@ body {
 
 .floating-quote {
   background: #ffd166;
-  color: #2b0b3a;
+  color: #2b1810;
   padding: 0.8rem 2rem;
   border-radius: 50px;
   font-weight: 800;
@@ -207,9 +207,33 @@ body {
 
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2.5rem;
-  margin-bottom: 2.5rem;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 1200px) {
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.services-page {
+  padding: 2rem 5%;
+  max-width: 1400px;
+  margin: 0 auto;
 }
 
 .service-card {
@@ -222,7 +246,7 @@ body {
   text-align: center;
   transition: all 0.4s ease;
   border: none;
-  color: #2b0b3a;
+  color: #3a1f14;
 }
 
 .service-card:hover {
@@ -230,7 +254,7 @@ body {
   box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
 }
 
-/* --- Circular service thumbnail (kept small on purpose) --- */
+/* --- Circular service thumbnail --- */
 .service-image-wrapper {
   width: 200px;
   height: 200px;
@@ -249,7 +273,7 @@ body {
 }
 
 .service-card:hover .service-image-wrapper {
-  box-shadow: 0 8px 24px rgba(60, 10, 60, 0.25);
+  box-shadow: 0 8px 24px rgba(43, 24, 16, 0.3);
   transform: scale(1.06) rotate(-2deg);
 }
 
@@ -260,7 +284,7 @@ body {
 .service-card h3 {
   font-size: 1.3rem;
   margin: 0.6rem 0;
-  color: #2b0b3a;
+  color: #3a1f14;
 }
 
 .service-body {
@@ -281,12 +305,12 @@ body {
 .price {
   font-size: 1.4rem;
   font-weight: 800;
-  color: #7a1f6f;
+  color: #a5652e;
   margin: 1rem 0;
 }
 
 .btn-cta {
-  background: #2b0b3a;
+  background: #2b1810;
   color: #ffd166;
   padding: 0.8rem 2rem;
   border-radius: 50px;
@@ -301,7 +325,7 @@ body {
 }
 
 .btn-cta:hover {
-  background: #7a1f6f;
+  background: #a5652e;
   color: #fff;
 }
 
@@ -407,7 +431,7 @@ body {
 .filter-btn.active,
 .filter-btn:hover {
   background: #ffd166;
-  color: #2b0b3a;
+  color: #2b1810;
   box-shadow: 0 0 15px rgba(255, 209, 102, 0.4);
 }
 
@@ -445,7 +469,7 @@ body {
 .card-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(43, 11, 58, 0.6);
+  background: rgba(43, 24, 16, 0.6);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -482,7 +506,7 @@ body {
 .lightbox {
   position: fixed;
   inset: 0;
-  background: rgba(15, 5, 20, 0.95);
+  background: rgba(15, 8, 5, 0.95);
   z-index: 99999;
   display: flex;
   align-items: center;
@@ -494,7 +518,7 @@ body {
 .lightbox-content {
   display: flex;
   flex-direction: row;
-  background: #2b0b3a;
+  background: #2b1810;
   border: 1px solid rgba(255, 209, 102, 0.3);
   border-radius: 24px;
   overflow: hidden;
@@ -516,7 +540,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: #2b0b3a;
+  background: #2b1810;
   color: #ffffff;
 }
 
@@ -541,7 +565,7 @@ body {
 
 .confirm-btn {
   background: #ffd166;
-  color: #2b0b3a;
+  color: #2b1810;
   padding: 18px;
   font-weight: 800;
   border: none;
@@ -603,7 +627,7 @@ body {
 .contact-wrapper {
   max-width: 700px;
   width: 100%;
-  background: rgba(43, 11, 58, 0.8);
+  background: rgba(43, 24, 16, 0.85);
   backdrop-filter: blur(15px);
   padding: 50px;
   border-radius: 30px;
@@ -688,7 +712,7 @@ body {
   margin-top: 30px;
   width: 100%;
   background: linear-gradient(90deg, #ffd166, #ffb703);
-  color: #2b0b3a;
+  color: #2b1810;
   border: none;
   padding: 18px;
   border-radius: 15px;
@@ -728,7 +752,7 @@ body {
    ============================================================ */
 .site-footer {
   padding: 4rem 1rem;
-  background: rgba(20, 6, 30, 0.8);
+  background: rgba(26, 15, 10, 0.85);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -790,7 +814,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(rgba(61, 10, 61, 0.8), rgba(61, 10, 61, 0.8)), url('../public/r.png');
+  background: linear-gradient(rgba(61, 34, 20, 0.85), rgba(61, 34, 20, 0.85)), url('../public/r.png');
   background-size: cover;
   background-position: center;
   text-align: center;
@@ -838,7 +862,7 @@ body {
 
 .btn-home {
   background-color: #ffd700;
-  color: #3d0a3d;
+  color: #3d2410;
 }
 
 .btn-contact {
@@ -895,6 +919,7 @@ body {
     gap: 0.5rem;
   }
 }
+
 /* ============================================================
    MOBILE FIXES
    ============================================================ */
@@ -924,35 +949,4 @@ body {
     text-align: center;
     width: 100%;
   }
-}
-
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 2rem;
-  margin-bottom: 2.0rem;
-}
-
-@media (max-width: 1200px) {
-  .services-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-@media (max-width: 800px) {
-  .services-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 500px) {
-  .services-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-.services-page {
-  padding: 2rem 5%;
-  max-width: 1400px;
-  margin: 0 auto;
 }

@@ -1,7 +1,7 @@
 import React from 'react';
 import { useCart } from '../context/CartContext';
 
-const phoneNumber = '256758919919';
+const phoneNumber = '256779232612';
 
 export default function CartDrawer({ isOpen, onClose }) {
   const { cartItems, removeFromCart, updateQty, clearCart } = useCart();
